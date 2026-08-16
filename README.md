@@ -1,40 +1,252 @@
-# ProLunch 143 — React redesign
+# 🍴 Rise & Dine 49 — Cafe Platform
 
-This version keeps the existing Next.js + React + Supabase architecture, but completely redesigns the public UI and admin UI around the ProLunch 143 visual language from the supplied logo: bright blue/cyan/orange/yellow cards, thick black outlines, sticker-like components, hand-drawn details, oversized typography and playful motion.
+Современное веб-приложение для управления меню и заказами ресторана **Rise & Dine 49**. Яркий, игривый дизайн с фирменным стилем - это больше, чем просто сайт ресторана, это визуальный опыт.
 
-## Run
+![Rise & Dine](https://img.shields.io/badge/Rise&Dine-49-blue?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-green?style=flat-square) ![Tailwind](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=flat-square)
+
+## 💫 О проекте
+
+Rise & Dine 49 — это полнофункциональная платформа для ресторана нового поколения. Включает публичную витрину с меню и внутреннюю админ-панель для управления блюдами.
+
+### Что внутри?
+
+✨ **Публичный сайт**
+
+- Героическая посадочная страница с фирменным дизайном
+- Просмотр полного меню в реальном времени
+- Фильтрация по категориям (завтраки, горячие блюда, выпечка, кофе)
+- Информация о локации и атмосфере ресторана
+
+🔐 **Админ-панель**
+
+- Безопасный вход персонала (email/пароль)
+- Добавление новых блюд с фото
+- Редактирование и управление меню
+- Категоризация блюд
+
+🎨 **Визуальный язык**
+
+- Яркие карточки (синий, голубой, оранжевый, жёлтый)
+- Толстые чёрные контуры (стиль наклеек)
+- Крупная типография и весёлая анимация
+- Полная адаптивность для мобильных устройств
+
+---
+
+## 🚀 Быстрый старт
+
+### Требования
+
+- Node.js 18+
+- Supabase аккаунт
+
+### Установка
 
 ```bash
+# Клонируй репозиторий
+git clone <repo-url>
+cd Rise-Dine-49
+
+# Установи зависимости
 npm install
-cp .env.local.example .env.local
+
+# Создай переменные окружения
+.env.local
+
+# Заполни .env.local своими ключами Supabase
+# NEXT_PUBLIC_SUPABASE_URL=your_url
+# NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_key
+```
+
+### Запуск в разработке
+
+```bash
 npm run dev
 ```
 
-Public site: `http://localhost:3000`
+Откроется в браузере:
 
-Menu: `http://localhost:3000/menu`
+- 🏠 **Главная:** http://localhost:3000
+- 🍽️ **Меню:** http://localhost:3000/menu
+- 🔑 **Админка:** http://localhost:3000/admin
 
-Admin: `http://localhost:3000/admin`
+---
 
-## Supabase
+## 📁 Структура проекта
 
-The existing `supabase/schema.sql` is preserved. It still provides the `dishes` table, RLS policies, realtime updates and the `dish-photos` storage bucket.
+```
+├── app/                        # Next.js приложение
+│   ├── layout.jsx              # Главный лейаут
+│   ├── page.jsx                # Главная страница
+│   ├── menu/                   # Страница меню
+│   └── admin/                  # Админ-панель
+│
+├── components/                 # Переиспользуемые компоненты
+│   ├── Navbar.jsx              # Навигация в стиле ProLunch
+│   ├── HeroSection.jsx         # Героическая секция с логотипом
+│   ├── FeaturesSection.jsx     # Блок с преимуществами
+│   ├── FeaturedMenuPreview.jsx # Витрина популярных блюд
+│   ├── MenuSection.jsx         # Полное меню с фильтром
+│   ├── DishCard.jsx            # Карточка блюда
+│   ├── LocationSection.jsx     # Информация о локации
+│   ├── Footer.jsx              # Подвал сайта
+│   └── admin/                  # Компоненты админки
+│       ├── LoginForm.jsx       # Форма входа
+│       ├── DishForm.jsx        # Форма добавления блюда
+│       └── DishList.jsx        # Список блюд для управления
+│
+├── lib/
+│   └── supabaseClient.js       # Конфиг Supabase
+│
+├── supabase/
+│   └── schema.sql              # SQL схема базы данных
+│
+├── public/                     # Статические файлы
+│
+├── app/globals.css             # Главные стили (цвета, типография, анимация)
+└── tailwind.config.js          # Конфиг Tailwind CSS
+```
 
-## Brand asset
+---
 
-`public/prolunch-logo.png` is based on the logo supplied with the redesign request and is used as the main hero sticker.
+## 🎨 Дизайн-система
 
-## Main redesign files
+### Цвета
 
-- `app/globals.css` — complete visual system and responsive styles
-- `components/Navbar.jsx` — sticker-style navigation
-- `components/HeroSection.jsx` — large brand hero
-- `components/FeaturesSection.jsx` — colored feature cards
-- `components/FeaturedMenuPreview.jsx` — live Supabase menu preview
-- `components/MenuSection.jsx` — full live menu with category filters
-- `components/DishCard.jsx` — redesigned dish cards
-- `components/LocationSection.jsx` — atmosphere + location/2GIS block
-- `components/Footer.jsx` — branded footer
-- `components/admin/*` — redesigned admin login, dish form and dish list
+- **Основной:** `#0099FF` (яркий голубой)
+- **Акцент:** `#FF6B35` (оранжевый)
+- **Фон:** `#FFF` (белый)
+- **Контуры:** `#000` (чёрный, толщина 3px)
 
-The Supabase data model and menu CRUD behavior are intentionally preserved while the presentation layer is redesigned.
+### Типография
+
+- **Большие заголовки:** Bold, oversized
+- **Описания:** Дружелюбные, читаемые
+- **CTA кнопки:** Жирный текст в рамках с чёрным контуром
+
+### Компоненты
+
+- Все карточки имеют толстые чёрные границы
+- Кнопки стилизованы как наклейки
+- Иконки из `lucide-react`
+
+---
+
+## 🔗 Интеграция с Supabase
+
+### База данных
+
+Таблица **dishes** с полями:
+
+- `id` — уникальный идентификатор
+- `title` — название блюда
+- `description` — описание
+- `price` — цена в ₸
+- `category` — категория (breakfast, mains, bakery, coffee)
+- `image_url` — ссылка на фото
+- `is_available` — доступность
+- `created_at` — дата создания
+
+### Хранилище
+
+- Бакет **dish-photos** для загрузки и хранения фотографий блюд
+- Публичный доступ для чтения
+
+### Аутентификация
+
+- Email/password auth для админов
+- Защита с Row Level Security (RLS)
+
+---
+
+## 📦 Зависимости
+
+| Пакет            | Версия  | Назначение           |
+| ---------------- | ------- | -------------------- |
+| **Next.js**      | 14.2.13 | React фреймворк      |
+| **React**        | 18.3.1  | UI библиотека        |
+| **Supabase**     | 2.45.4  | Backend as a Service |
+| **Tailwind CSS** | 3.4.13  | Утилиты стилизации   |
+| **Lucide React** | 0.441.0 | SVG иконки           |
+
+---
+
+## 🛠️ Команды
+
+```bash
+# Разработка
+npm run dev          # Запуск в dev режиме
+
+# Продакшн
+npm run build        # Сборка для продакшна
+npm start           # Запуск собранного приложения
+
+# Линтинг
+npm run lint        # Проверка кода
+```
+
+---
+
+## 🔐 Безопасность
+
+- Переменные окружения хранятся в `.env.local`
+- Никогда не коммитируй `.env.local` в Git (уже в `.gitignore`)
+- Используется Row Level Security (RLS) в Supabase
+- Аутентификация обязательна для админ-панели
+
+---
+
+## 🚀 Развертывание
+
+### На Vercel (рекомендуется)
+
+```bash
+# Подключи репозиторий к Vercel
+vercel
+```
+
+Vercel автоматически:
+
+- Установит зависимости
+- Соберёт приложение
+- Разместит на CDN
+
+### Переменные окружения на Vercel
+
+1. Перейди в Settings → Environment Variables
+2. Добавь:
+   - `NEXT_PUBLIC_SUPABASE_URL`
+   - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
+
+---
+
+## 💡 Примеры использования
+
+### Добавить новое блюдо через админку
+
+1. Перейди на `/admin`
+2. Введи email и пароль
+3. Заполни форму: название, описание, цена, категория, фото
+4. Нажми "Добавить блюдо"
+5. Блюдо появится на главном сайте в реальном времени!
+
+### Фильтровать меню
+
+1. Перейди на `/menu`
+2. Выбери категорию фильтром
+3. Просмотри все блюда в категории
+
+---
+
+## 📝 Лицензия
+
+MIT — используй свободно 🎉
+
+---
+
+## 📞 Контакты
+
+**Rise & Dine 49**  
+Красивый ресторан с вкусной едой и ярким дизайном
+
+**Технологический стек:** Next.js + Supabase + дизайн-система
