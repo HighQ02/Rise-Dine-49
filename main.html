@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>ProLunch 143 — Кофейня</title>
+
+    <meta
+      name="description"
+      content="ProLunch 143 — место для вкусного кофе, еды и хорошего настроения. Алматы."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Comic+Neue:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="stile.css" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+      <a href="#home" class="brand">
+        <img src="logo.png" alt="ProLunch 143" />
+      </a>
+
+      <nav class="nav">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#atmosphere">Атмосфера</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a href="#menu" class="header-button">
+        Посмотреть меню
+        <span>↗</span>
+      </a>
+
+      <button class="mobile-menu" aria-label="Открыть меню">☰</button>
+    </header>
+
+    <main>
+      <!-- ================= HERO ================= -->
+
+      <section class="hero" id="home">
+        <div class="hero-doodle doodle-star">✦</div>
+        <div class="hero-doodle doodle-circle"></div>
+        <div class="hero-doodle doodle-arrow">↘</div>
+
+        <div class="hero-content">
+          <div class="small-label">КОФЕ • ЕДА • НАСТРОЕНИЕ</div>
+
+          <h1>
+            ПРОСТО<br />
+            <span>ВКУСНО.</span>
+          </h1>
+
+          <p>
+            Место, куда заходят за кофе, остаются ради атмосферы, а возвращаются
+            ради еды.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#menu" class="btn btn-black">
+              Что будем есть?
+              <span>↓</span>
+            </a>
+
+            <a href="#contacts" class="btn btn-white"> Где мы? </a>
+          </div>
+        </div>
+
+        <!-- HERO COLLAGE -->
+
+        <div class="hero-collage">
+          <div class="paint-splash splash-blue"></div>
+          <div class="paint-splash splash-yellow"></div>
+
+          <div class="food-card card-blue rotate-left">
+            <div class="card-icon">☕</div>
+            <span>COFFEE</span>
+          </div>
+
+          <div class="food-card card-orange rotate-right">
+            <div class="card-icon">🥐</div>
+            <span>FOOD</span>
+          </div>
+
+          <div class="food-card card-yellow rotate-small">
+            <div class="card-icon">#143</div>
+            <span>GOOD VIBES</span>
+          </div>
+
+          <div class="sticker">YUMMY!</div>
+        </div>
+      </section>
+
+      <!-- ================= MARQUEE ================= -->
+
+      <div class="marquee">
+        <div class="marquee-inner">
+          <span>PROLUNCH 143</span>
+          <b>✦</b>
+
+          <span>КОФЕ</span>
+          <b>✦</b>
+
+          <span>ЕДА</span>
+          <b>✦</b>
+
+          <span>НАСТРОЕНИЕ</span>
+          <b>✦</b>
+
+          <span>PROLUNCH 143</span>
+          <b>✦</b>
+
+          <span>КОФЕ</span>
+          <b>✦</b>
+
+          <span>ЕДА</span>
+          <b>✦</b>
+        </div>
+      </div>
+
+      <!-- ================= ABOUT ================= -->
+
+      <section class="about section" id="about">
+        <div class="section-label blue-label">01 — О НАС</div>
+
+        <div class="about-grid">
+          <div class="about-title">
+            <h2>
+              НЕ ПРОСТО<br />
+              <span>КОФЕЙНЯ.</span>
+            </h2>
+
+            <div class="hand-line"></div>
+          </div>
+
+          <div class="about-text">
+            <p class="big-text">
+              ProLunch 143 — это место для тех, кто любит вкусно поесть, выпить
+              хороший кофе и просто немного выдохнуть.
+            </p>
+
+            <p>
+              Здесь можно быстро забежать за кофе, спокойно пообедать или
+              зависнуть с друзьями.
+            </p>
+
+            <div class="mini-stats">
+              <div>
+                <strong>143</strong>
+                <span>настроение</span>
+              </div>
+
+              <div>
+                <strong>∞</strong>
+                <span>кофе</span>
+              </div>
+
+              <div>
+                <strong>♡</strong>
+                <span>вкусно</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= MENU ================= -->
+
+      <section class="menu-section section" id="menu">
+        <div class="section-top">
+          <div class="section-label orange-label">02 — МЕНЮ</div>
+
+          <div class="scribble">choose<br />your mood →</div>
+        </div>
+
+        <h2 class="section-title">
+          ЧТО БУДЕМ<br />
+          <span>БРАТЬ?</span>
+        </h2>
+
+        <div class="menu-grid">
+          <!-- CARD -->
+
+          <article class="menu-card menu-blue">
+            <div class="menu-number">01</div>
+
+            <div class="menu-illustration">☕</div>
+
+            <h3>КОФЕ</h3>
+
+            <p>Эспрессо, капучино, латте и всё, что нужно для хорошего утра.</p>
+
+            <a href="#" class="menu-link"> Смотреть → </a>
+          </article>
+
+          <!-- CARD -->
+
+          <article class="menu-card menu-orange">
+            <div class="menu-number">02</div>
+
+            <div class="menu-illustration">🥐</div>
+
+            <h3>ЗАВТРАК</h3>
+
+            <p>Когда хочется начать день вкусно, а не просто начать день.</p>
+
+            <a href="#" class="menu-link"> Смотреть → </a>
+          </article>
+
+          <!-- CARD -->
+
+          <article class="menu-card menu-yellow">
+            <div class="menu-number">03</div>
+
+            <div class="menu-illustration">🍜</div>
+
+            <h3>ОБЕД</h3>
+
+            <p>Нормальный обед, после которого хочется жить дальше.</p>
+
+            <a href="#" class="menu-link"> Смотреть → </a>
+          </article>
+
+          <!-- CARD -->
+
+          <article class="menu-card menu-cyan">
+            <div class="menu-number">04</div>
+
+            <div class="menu-illustration">🍰</div>
+
+            <h3>ДЕСЕРТ</h3>
+
+            <p>Потому что «я только кофе» — это ненадолго.</p>
+
+            <a href="#" class="menu-link"> Смотреть → </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= BIG STATEMENT ================= -->
+
+      <section class="statement">
+        <div class="statement-scribble scribble-1">YUM!</div>
+        <div class="statement-scribble scribble-2">143</div>
+
+        <h2>
+          ЕДА<br />
+          КОТОРУЮ<br />
+          <span>ХОЧЕТСЯ.</span>
+        </h2>
+
+        <p>
+          Без лишнего пафоса.<br />
+          Просто вкусно.
+        </p>
+      </section>
+
+      <!-- ================= ATMOSPHERE ================= -->
+
+      <section class="atmosphere section" id="atmosphere">
+        <div class="section-label yellow-label">03 — АТМОСФЕРА</div>
+
+        <div class="atmosphere-heading">
+          <h2>
+            ЗАХОДИ<br />
+            <span>В ГОСТИ.</span>
+          </h2>
+
+          <p>У ProLunch есть одно правило: хорошее настроение обязательно.</p>
+        </div>
+
+        <div class="gallery">
+          <div class="gallery-item gallery-one">
+            <div class="fake-photo">
+              <span>COFFEE</span>
+            </div>
+          </div>
+
+          <div class="gallery-item gallery-two">
+            <div class="fake-photo">
+              <span>LUNCH</span>
+            </div>
+          </div>
+
+          <div class="gallery-item gallery-three">
+            <div class="fake-photo">
+              <span>143</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= INSTAGRAM ================= -->
+
+      <section class="instagram-section">
+        <div class="instagram-inner">
+          <div>
+            <div class="section-label">04 — INSTAGRAM</div>
+
+            <h2>
+              МЫ ЕСТЬ<br />
+              <span>В INSTAGRAM.</span>
+            </h2>
+          </div>
+
+          <a target="_blank" class="instagram-button">
+            @prolunch_143
+            <span>↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ================= CONTACTS ================= -->
+
+      <section class="contacts section" id="contacts">
+        <div class="section-label blue-label">05 — КОНТАКТЫ</div>
+
+        <div class="contacts-grid">
+          <div class="contact-main">
+            <h2>
+              ЖДЁМ<br />
+              <span>ТЕБЯ.</span>
+            </h2>
+
+            <p>
+              Алматы<br />
+              ProLunch 143
+            </p>
+
+            <div class="contact-buttons">
+              <a href="#" target="_blank" class="contact-btn"> Instagram ↗ </a>
+
+              <a href="#" target="_blank" class="contact-btn"> 2GIS ↗ </a>
+            </div>
+          </div>
+
+          <div class="contact-note">
+            <div class="note-pin">✦</div>
+
+            <h3>
+              ЗАХОДИ<br />
+              НА КОФЕ
+            </h3>
+
+            <div class="note-arrow">↓</div>
+
+            <p>
+              Один кофе.<br />
+              Один десерт.<br />
+              И день уже лучше.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+      <div class="footer-logo">Rise & Dine <span>49</span></div>
+
+      <div class="footer-text">Сделано с любовью и кофе ☕</div>
+
+      <div class="footer-copy">© 2026 Rise & Dine 49</div>
+    </footer>
+
+    <script>
+      /* ================= MOBILE MENU ================= */
+
+      const mobileButton = document.querySelector(".mobile-menu");
+      const nav = document.querySelector(".nav");
+
+      mobileButton.addEventListener("click", () => {
+        nav.classList.toggle("active");
+      });
+
+      /* ================= SCROLL ANIMATION ================= */
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+            }
+          });
+        },
+        {
+          threshold: 0.12,
+        },
+      );
+
+      document
+        .querySelectorAll(".section, .menu-card, .gallery-item")
+        .forEach((element) => {
+          element.classList.add("reveal");
+
+          observer.observe(element);
+        });
+
+      /* ================= CLOSE MOBILE NAV ================= */
+
+      document.querySelectorAll(".nav a").forEach((link) => {
+        link.addEventListener("click", () => {
+          nav.classList.remove("active");
+        });
+      });
+    </script>
+  </body>
+</html>
